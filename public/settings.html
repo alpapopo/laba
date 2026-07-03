@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Настройки</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="box">
+        <h1>Настройки</h1>
+        <p>Предпочитаемое представление каталога:</p>
+        <form id="settingsForm">
+            <label><input type="radio" name="view" value="grid"> Сетка</label>
+            <label><input type="radio" name="view" value="list"> Список</label>
+            <button type="submit">Сохранить</button>
+        </form>
+        <p id="status"></p>
+        <p><a href="/catalog.html">Перейти в каталог</a></p>
+    </div>
+
+    <script src="/js/settings.js"></script>
+</body>
+</html>
